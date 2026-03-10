@@ -1,0 +1,33 @@
+<div class="goalThresholdSummary goalThresholdSummary-{{ summary.status }}">
+    <div class="goalThresholdSummaryHeader">
+        <h3>{{ 'GoalThresholds_TargetTracking'|translate }}</h3>
+        <span class="goalThresholdStatus goalThresholdStatus-{{ summary.status }}">
+            {{ summary.statusLabel }}
+        </span>
+    </div>
+
+    <div class="goalThresholdSummaryMetrics">
+        <div class="goalThresholdMetric">
+            <span class="goalThresholdMetricLabel">{{ 'GoalThresholds_Actual'|translate }}</span>
+            <strong>{{ summary.actualPretty }}</strong>
+        </div>
+        <div class="goalThresholdMetric">
+            <span class="goalThresholdMetricLabel">{{ 'GoalThresholds_Target'|translate }}</span>
+            <strong>{{ summary.targetPretty }}</strong>
+        </div>
+        <div class="goalThresholdMetric">
+            <span class="goalThresholdMetricLabel">{{ 'General_Period'|translate }}</span>
+            <strong>{{ summary.targetPeriodLabel }}</strong>
+        </div>
+    </div>
+
+    <div class="goalThresholdProgress">
+        <div class="goalThresholdProgressBar">
+            <span
+                class="goalThresholdProgressFill goalThresholdProgressFill-{{ summary.status }}"
+                style="width: {{ summary.progressWidth }}%;"
+            ></span>
+        </div>
+        <span class="goalThresholdProgressLabel">{{ summary.progressPercent }}%</span>
+    </div>
+</div>

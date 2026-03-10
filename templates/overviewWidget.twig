@@ -1,0 +1,44 @@
+<div class="goalThresholdsWidget">
+    {% if summaries is empty %}
+        <div class="alert alert-info">
+            {{ 'GoalThresholds_NoTargetsConfigured'|translate }}
+        </div>
+    {% else %}
+        <table class="dataTable entityTable goalThresholdsOverviewTable">
+            <thead>
+            <tr>
+                <th>{{ 'General_Goal'|translate }}</th>
+                <th class="center">{{ 'GoalThresholds_Actual'|translate }}</th>
+                <th class="center">{{ 'GoalThresholds_Target'|translate }}</th>
+                <th>{{ 'General_Period'|translate }}</th>
+                <th>{{ 'General_Status'|translate }}</th>
+                <th>{{ 'GoalThresholds_Progress'|translate }}</th>
+            </tr>
+            </thead>
+            <tbody>
+            {% for summary in summaries %}
+                <tr>
+                    <td>{{ summary.goalName }}</td>
+                    <td class="center">{{ summary.actualPretty }}</td>
+                    <td class="center">{{ summary.targetPretty }}</td>
+                    <td>{{ summary.targetPeriodLabel }}</td>
+                    <td>
+                        <span class="goalThresholdStatus goalThresholdStatus-{{ summary.status }}">
+                            {{ summary.statusLabel }}
+                        </span>
+                    </td>
+                    <td class="goalThresholdProgressCell">
+                        <div class="goalThresholdProgressBar">
+                            <span
+                                class="goalThresholdProgressFill goalThresholdProgressFill-{{ summary.status }}"
+                                style="width: {{ summary.progressWidth }}%;"
+                            ></span>
+                        </div>
+                        <span class="goalThresholdProgressLabel">{{ summary.progressPercent }}%</span>
+                    </td>
+                </tr>
+            {% endfor %}
+            </tbody>
+        </table>
+    {% endif %}
+</div>

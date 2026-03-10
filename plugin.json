@@ -1,0 +1,25 @@
+{
+    "name": "GoalThresholds",
+    "version": "0.1.0",
+    "description": "Adds conversion targets to goals and shows progress against those targets in goal reports.",
+    "theme": false,
+    "require": {
+        "matomo": ">=5.0.0-rc5,<6.0.0-b1"
+    },
+    "authors": [
+        {
+            "name": "Ronan Chardonneau",
+            "email": "contact@ronan-chardonneau.fr",
+            "homepage": "https://ronan-chardonneau.fr"
+        }
+    ],
+    "license": "GPL v3+",
+    "homepage": "https://ronan-chardonneau.fr",
+    "keywords": [
+        "goals",
+        "targets",
+        "kpi",
+        "thresholds",
+        "conversions"
+    ]
+}

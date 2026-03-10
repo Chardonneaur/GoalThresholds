@@ -1,0 +1,19 @@
+{
+  "GoalThresholds": {
+    "Actual": "Actual conversions",
+    "NoTargetsConfigured": "No goal targets have been configured for this website yet.",
+    "PeriodDay": "Day",
+    "PeriodMonth": "Month",
+    "PeriodWeek": "Week",
+    "PeriodYear": "Year",
+    "Progress": "Progress",
+    "StatusAbove": "Above target",
+    "StatusBelow": "Below target",
+    "StatusOnTarget": "On target",
+    "Target": "Target conversions",
+    "TargetHelp": "Set the number of conversions you expect for the selected reporting period.",
+    "TargetPeriod": "Target period",
+    "TargetPeriodHelp": "Progress is calculated against this reporting period using the current page date as the reference point.",
+    "TargetTracking": "Target tracking"
+  }
+}
